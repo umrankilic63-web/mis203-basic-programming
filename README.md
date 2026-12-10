@@ -87,3 +87,15 @@ This program simulates monthly savings with interest and deposits.
 **Result:** The goal was reached in 4 months with a final balance of 3070.80.
 
 **Change after testing:** Added input validation to reject negative balances and interest rates, and non-positive deposits and goals.
+
+## Week 08
+
+
+**What did you change?** I selected my own cafe products and prices. I organized the program into three separate Python files.
+
+**Tests:**
+(To be completed after running the program.)
+
+**Why three files?**
+
+The `cafe.py` file contains the classes, `storage.py` handles reading and writing files, and `main.py` manages user input and the program menu. Using three files makes the code more organized and easier to understand and update.
